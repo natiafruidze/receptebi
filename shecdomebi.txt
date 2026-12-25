@@ -1,0 +1,7 @@
+git checkout -b axali-gverdi
+touch kontaqti.html
+git add .
+git commit -m "davamate kontaqti"
+git push -u origin axali-gverdigit checkout main
+git merge axali-gverdi
+git push
